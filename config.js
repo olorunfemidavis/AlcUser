@@ -1,7 +1,7 @@
 var config = {}
 
-config.endpoint = "fzanymongol.documents.azure.com:10255/";
-config.primaryKey = "Cwg8ErXXvzOgdKCkyIb71lIv5ZMxteKMaPr1sb2oD2PbjTOAaDoPUjrlkhUQFaFR5L9Yo59MO3NzgpT6pIsUvQ==";
+config.endpoint = process.env.DOCUMENTDB_ENDPOINT;
+config.primaryKey = process.env.DOCUMENTDB_KEY;
 
 config.database = {
     "id": "UserDB"
